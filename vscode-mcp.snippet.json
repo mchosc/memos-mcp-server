@@ -1,0 +1,16 @@
+{
+  "memos": {
+    "type": "stdio",
+    "command": "/Users/seth/Documents/GitHub/animusystems/memos-mcp-server/.venv/bin/python3",
+    "args": [
+      "/Users/seth/Documents/GitHub/animusystems/memos-mcp-server/server.py"
+    ],
+    "env": {
+      "MEMOS_URL": "http://localhost:8000",
+      "MEMOS_USER_ID": "kb-8140ec32-3969-4269-87b5-6b9fe4f28913",
+      "MEMOS_CUBE_ID": "8140ec32-3969-4269-87b5-6b9fe4f28913",
+      "MEMOS_AUTHOR": "seth",
+      "MEMOS_ORIGIN": "vscode"
+    }
+  }
+}
